@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos de Elite | Patinhas Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="produtos.css">
+</head>
+
+<body>
+
+  <div class="faixa-topo">
+    <div class="conteiner">
+      <span>
+        <!-- Ícone de frete -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 17V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"></path>
+          <path d="M14 9h3.6a1 1 0 0 1 .78.38l2.4 3a1 1 0 0 1 .22.62V16a1 1 0 0 1-1 1h-1"></path>
+          <path d="M9 17h5"></path>
+          <circle cx="6.5" cy="17.5" r="2"></circle>
+          <circle cx="17.5" cy="17.5" r="2"></circle>
+        </svg> Frete grátis para compras acima de R$199</span>
+      <span>
+        <!-- Ícone de qualidade -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3 4.5 6v5.5c0 4.7 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.8 7.5-9.5V6z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg> Qualidade premium para pets e humanos</span>
+      <span>
+        <!-- Ícone de WhatsApp -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path>
+        </svg> Atendimento via WhatsApp</span>
+    </div>
+  </div>
+
+  <header class="cabecalho">
+    <div class="conteiner cabecalho-caixa">
+      <a href="index.html" class="logo"><span class="logo-icone">
+          <!-- Ícone de logo -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <g transform="scale(.375)">
+              <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+              <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+              <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+              <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+              <path
+                d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+              </path>
+            </g>
+          </svg></span><span class="logo-texto">PATINHAS<small>SHOP</small></span></a>
+      <form class="busca" role="search">
+        <input type="search" placeholder="Buscar produtos, whey, creatina..." aria-label="Buscar produtos">
+        <button type="submit" aria-label="Buscar">
+          <!-- Ícone de busca -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+      <nav class="links-usuario" aria-label="Conta">
+        <a href="login.html" id="link-conta">
+          <!-- Ícone de conta -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M5 21a7 7 0 0 1 14 0"></path>
+          </svg> Entrar / Cadastrar</a>
+        <a href="favoritos.html">♡ Favoritos <span class="contador-fav">0</span></a>
+        <a href="carrinho.html">
+          <!-- Ícone de carrinho -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="21" r="1"></circle>
+            <circle cx="19" cy="21" r="1"></circle>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+          </svg> Carrinho <span class="contador">0</span></a>
+      </nav>
+    </div>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html">INÍCIO</a><a href="produtos.html" class="ativo">PRODUTOS</a><a href="produtos.html">PARA
+        PETS</a><a href="produtos.html">PARA HUMANOS</a><a href="produtos.html">COMBOS</a><a
+        href="produtos.html">PROMOÇÕES</a><a href="quemsomos.html">QUEM SOMOS</a><a href="#">BLOG</a><a
+        href="quemsomos.html#contato">CONTATO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="capa">
+      <div class="conteiner capa-caixa">
+        <!-- FALTA IMAGEM da capa (leão, gorila e touro): salve como img/capa-produtos.jpg e coloque <img src="img/capa-produtos.jpg" alt="..."> dentro da div abaixo -->
+        <div class="capa-img"><img src="img/bannerleaomacacotourourso.png" alt=""></div>
+        <div class="capa-texto">
+          <h1>PRODUTOS DE<br><em>ELITE</em></h1>
+          <p>Suplementação de alta performance para pets e tutores. Qualidade garantida e resultados reais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chamada conteiner">
+      <div class="chamada-img"><img src="img/treine-junto-produtos.jpg" width="700" height="470"
+          alt="Gato e cachorro musculosos na academia"></div>
+      <div class="chamada-texto">
+        <h2>TREINE JUNTO.<br><span>EVOLUA JUNTO.</span></h2>
+        <p>Na Patinhas Shop, você treina ao lado do seu pet, cuidando e fortalecendo vocês dois. Suplementos para você e
+          para seu amigo evoluírem.</p>
+      </div>
+      <div class="chamada-cards">
+        <div><span>
+            <!-- Ícone de energia -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"></path>
+            </svg></span><b>ENERGIA</b><small>Força mental e física</small></div>
+        <div><span>
+            <!-- Ícone de força -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5v11"></path>
+              <path d="M17.5 6.5v11"></path>
+              <path d="M3 9v6"></path>
+              <path d="M21 9v6"></path>
+              <path d="M6.5 12h11"></path>
+            </svg></span><b>FORÇA</b><small>Ganho de massa real</small></div>
+        <div><span>
+            <!-- Ícone de saúde -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <path d="M9 9h.01"></path>
+              <path d="M15 9h.01"></path>
+            </svg></span><b>BEM-ESTAR</b><small>Longevidade ativa</small></div>
+      </div>
+    </section>
+    <section class="secao conteiner">
+      <div class="produtos">
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/bloco-whey-elite.jpg" width="800" height="447"
+              alt="Dobermann ao lado do pote de whey"></div>
+          <h3>WHEY PROTEIN ELITE</h3>
+          <p>Suplementação premium para alta performance e recuperação muscular, pensada para pets ativos e seus
+            tutores.</p>
+          <small>
+            <!-- Ícone de marca -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg> Patinhas Avançadas</small>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-mass-gainer.jpg" width="700" height="641"
+              alt="Elite Whey Gold Carne"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>900g</span></div>
+          <h3>Elite Whey Gold Carne</h3>
+          <p class="preco">R$ 159,90</p><small>ou 3x de R$ 53,30</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-whey-gato.jpg" width="683" height="679"
+              alt="Whey Pet Muscle Chocolate"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>900g</span></div>
+          <h3>Whey Pet Muscle Chocolate</h3>
+          <p class="preco">R$ 119,90</p><small>ou 3x de R$ 39,97</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-whey-morango.jpg" width="700" height="564"
+              alt="Whey Premium Isolado Morango"><span class="selo">-15%</span></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>900g</span></div>
+          <h3>Whey Premium Isolado Morango</h3>
+          <p class="preco">R$ 179,90</p><small>ou 3x de R$ 59,97</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/prod-creatina-extreme.jpg" width="700" height="391"
+              alt="Creatina Extreme"></div>
+          <h3>CREATINA EXTREME</h3>
+          <p>Força e energia explosiva no treino. Fórmula monohidratada de rápida absorção e máxima pureza.</p>
+          <small>
+            <!-- Ícone de marca -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg> Patinhas Avançadas</small>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-creatina-monohidratada.jpg" width="700" height="700"
+              alt="Creatina Monohidrato Pets"><span class="selo">NOVO</span></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>300g</span></div>
+          <h3>Creatina Monohidrato Pets</h3>
+          <p class="preco">R$ 84,90</p><small>ou 3x de R$ 28,30</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-creatina-creapure.jpg" width="700" height="564"
+              alt="Creatina Creatura Premium"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>300g</span></div>
+          <h3>Creatina Creatura Premium</h3>
+          <p class="preco">R$ 110,00</p><small>ou 3x de R$ 36,67</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-creatina-max-pack.jpg" width="700" height="564"
+              alt="Creatina Muscle Pack"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>600g</span></div>
+          <h3>Creatina Muscle Pack</h3>
+          <p class="preco">R$ 139,90</p><small>ou 3x de R$ 46,63</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/banner-pre-treino-pantera.jpg" width="800" height="447"
+              alt="Pantera com raios"></div>
+          <h3>PRÉ-TREINO EXPLOSIVO</h3>
+          <p>Energia e foco para treinar mais forte, com ingredientes selecionados e sabor intenso.</p>
+          <small>
+            <!-- Ícone de marca -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg> Patinhas Avançadas</small>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-pre-workout-carne.jpg" width="700" height="700"
+              alt="Pré-Treino Pet Frutas Roxas"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>300g</span></div>
+          <h3>Pré-Treino Pet Frutas Roxas</h3>
+          <p class="preco">R$ 129,90</p><small>ou 3x de R$ 43,30</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-pre-treino-maca-verde.jpg" width="700" height="700"
+              alt="Pré-Treino Monstro Maçã Verde"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>300g</span></div>
+          <h3>Pré-Treino Monstro Maçã Verde</h3>
+          <p class="preco">R$ 129,90</p><small>ou 3x de R$ 43,30</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-volt.jpg" width="700" height="651" alt="Termo Capa Endorfina">
+          </div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>120g</span></div>
+          <h3>Termo Capa Endorfina</h3>
+          <p class="preco">R$ 79,90</p><small>ou 3x de R$ 26,63</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/prod-termogenico-ignite.jpg" width="700" height="391"
+              alt="Termogênico Ignite"></div>
+          <h3>TERMOGÊNICOS E BEM-ESTAR</h3>
+          <p>Queima de gordura, saúde das articulações e vitaminas para manter você e seu pet em equilíbrio.</p>
+          <small>
+            <!-- Ícone de marca -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg> Patinhas Avançadas</small>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-bcaa.jpg" width="700" height="601"
+              alt="L-Carnitina Performance Burn"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>120g</span></div>
+          <h3>L-Carnitina Performance Burn</h3>
+          <p class="preco">R$ 49,90</p><small>ou 3x de R$ 16,63</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-multivitaminico.jpg" width="700" height="601"
+              alt="Multivitamínico Pets Pack"><span class="selo">-10%</span></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>90 caps</span></div>
+          <h3>Multivitamínico Pets Pack</h3>
+          <p class="preco">R$ 89,90</p><small>ou 3x de R$ 29,97</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+        <article class="produto">
+          <div class="produto-img"><img src="img/prod-kinship.jpg" width="700" height="564"
+              alt="Fórmula Articular Colágeno + C"></div>
+          <button class="favorito" aria-label="Favoritar">♡</button>
+          <div class="produto-info"><span>SUPLEMENTO PREMIUM</span><span>300g</span></div>
+          <h3>Fórmula Articular Colágeno + C</h3>
+          <p class="preco">R$ 149,90</p><small>ou 3x de R$ 49,97</small>
+          <a href="#" class="botao botao-dourado botao-total" data-add-carrinho>ADICIONAR AO CARRINHO</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteiner rodape-caixa">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-icone">
+            <!-- Ícone de marca -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg></span><span class="logo-texto">PATINHAS SHOP</span></a>
+        <p class="rodape-sobre">A primeira marca de suplementação de alta performance focada na evolução e saúde mútua
+          de pets e seus tutores. Ciência pura, energia brutal.</p>
+      </div>
+      <div>
+        <h4>LINKS ÚTEIS</h4>
+        <a href="index.html">Página Inicial</a><a href="produtos.html">Suplementos Pets</a><a
+          href="produtos.html">Suplementos Humanos</a><a href="#">Combos da Elite</a><a href="#">Laudos
+          Laboratoriais</a>
+      </div>
+      <div>
+        <h4>SUPORTE</h4>
+        <a href="#">Dúvidas Frequentes</a><a href="#">Política de Envio</a><a href="#">Trocas e Devoluções</a><a
+          href="#">Fale Conosco</a><a href="#">Trabalhe Conosco</a>
+      </div>
+      <div>
+        <h4>REDES SOCIAIS</h4>
+        <p>Acompanhe nossas novidades e compartilhe seus treinos e conquistas diárias!</p>
+        <div class="redes">
+          <a href="#" aria-label="Instagram"><img src="img/icone-instagram.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="TikTok"><img src="img/icone-tiktok.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="WhatsApp"><img src="img/icone-whatsapp.png" width="96" height="96" alt=""></a>
+        </div>
+      </div>
+    </div>
+    <div class="conteiner rodape-base">
+      <span>© 2026 Patinhas Shop. Todos os direitos reservados.</span>
+      <span>Desenvolvido com ♥ para Máxima Performance e Qualidade.</span>
+    </div>
+  </footer>
+
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="favoritos.js" defer></script>
+</body>
+
+</html>

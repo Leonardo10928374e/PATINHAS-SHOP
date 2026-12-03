@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quem somos | Patinhas Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="quem-somos.css">
+</head>
+
+<body>
+
+  <div class="faixa-topo">
+    <div class="conteiner">
+      <span>
+        <!-- Ícone de telefone -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 17V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"></path>
+          <path d="M14 9h3.6a1 1 0 0 1 .78.38l2.4 3a1 1 0 0 1 .22.62V16a1 1 0 0 1-1 1h-1"></path>
+          <path d="M9 17h5"></path>
+          <circle cx="6.5" cy="17.5" r="2"></circle>
+          <circle cx="17.5" cy="17.5" r="2"></circle>
+        </svg> Frete grátis para compras acima de R$199</span>
+      <span>
+        <!-- Ícone de coração -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3 4.5 6v5.5c0 4.7 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.8 7.5-9.5V6z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg> Qualidade premium para pets e humanos</span>
+      <span>
+        <!-- Ícone de WhatsApp -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path>
+        </svg> Atendimento via WhatsApp</span>
+    </div>
+  </div>
+
+  <header class="cabecalho">
+    <div class="conteiner cabecalho-caixa">
+      <a href="index.html" class="logo"><span class="logo-icone">
+          <!-- Ícone de marca -->
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <g transform="scale(.375)">
+              <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+              <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+              <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+              <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+              <path
+                d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+              </path>
+            </g>
+          </svg></span><span class="logo-texto">PATINHAS<small>SHOP</small></span></a>
+      <form class="busca" role="search">
+        <input type="search" placeholder="Buscar produtos, whey, creatina..." aria-label="Buscar produtos">
+        <button type="submit" aria-label="Buscar">
+          <!-- Ícone de busca -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+      <nav class="links-usuario" aria-label="Conta">
+        <a href="login.html" id="link-conta">
+          <!-- Ícone de usuário -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M5 21a7 7 0 0 1 14 0"></path>
+          </svg> Entrar / Cadastrar</a>
+        <a href="favoritos.html">♡ Favoritos <span class="contador-fav">0</span></a>
+        <a href="carrinho.html">
+          <!-- Ícone de carrinho -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="21" r="1"></circle>
+            <circle cx="19" cy="21" r="1"></circle>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+          </svg> Carrinho <span class="contador">0</span></a>
+      </nav>
+    </div>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html">INÍCIO</a><a href="produtos.html">PRODUTOS</a><a href="produtos.html">PARA PETS</a><a
+        href="produtos.html">PARA HUMANOS</a><a href="produtos.html">COMBOS</a><a href="produtos.html">PROMOÇÕES</a><a
+        href="quemsomos.html" class="ativo">QUEM SOMOS</a><a href="#">BLOG</a><a
+        href="quemsomos.html#contato">CONTATO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cabecalho-pagina conteiner">
+      <h1>QUEM <span>SOMOS?</span></h1>
+      <p>Conheça a história e o compromisso científico de uma marca que nutre a força de forma integrada para você e sua
+        matilha.</p>
+    </section>
+
+    <section class="marca conteiner">
+      <div class="marca-img"><img src="img/banner-aura-vitality.jpg" width="900" height="604"
+          alt="Pote de suplemento Patinhas Shop"></div>
+      <div class="marca-texto">
+        <small>IDENTIDADE DE MARCA</small>
+        <h2>FORJADOS NA HARMONIA DE DESEMPENHO E NUTRIÇÃO</h2>
+        <p>A Patinhas Shop nasceu da percepção de que a evolução não é um caminho solitário. Quando você decide mudar de
+          patamar físico e de saúde, sua fera o acompanha. Nossos produtos são concebidos em laboratórios de ponta
+          utilizando apenas componentes nobres e laudos certificados.</p>
+      </div>
+    </section>
+
+    <section class="pilares">
+      <div class="conteiner pilares-caixa">
+        <article class="pilar">
+          <span class="pilar-icone">
+            <!-- Ícone de coração -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 7v14"></path>
+              <path
+                d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+              </path>
+            </svg></span>
+          <h3>O NOSSO MANIFESTO</h3>
+          <p>Na Patinhas Shop, não vendemos apenas suplementos - entregamos o combustível para despertar a fera que
+            existe em você. Cumpra metas, quebre recordes e domine o seu território. Nutra o seu instinto de vencedor e
+            viva em harmonia.</p>
+        </article>
+        <article class="pilar">
+          <span class="pilar-icone">
+            <!-- Ícone de identidade -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3 4.5 6v5.5c0 4.7 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.8 7.5-9.5V6z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg></span>
+          <h3>A NOSSA IDENTIDADE</h3>
+          <p>Nossa matilha une a energia da cultura fitness real com a força e personalidade dos nossos mascotes: o
+            Leão, com foco inabalável e domínio; a Corça, com força bruta e disciplina pura; o Touro, com carga pesada e
+            resiliência absoluta.</p>
+        </article>
+        <article class="pilar">
+          <span class="pilar-icone">
+            <!-- Ícone de ciência -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2">
+              </path>
+              <path d="M8.5 2h7"></path>
+              <path d="M7 16h10"></path>
+            </svg></span>
+          <h3>A CIÊNCIA POR TRÁS</h3>
+          <p>Resultado de verdade exige ciência e qualidade extrema. Garantimos performance com transparência total de
+            rótulos, insumos de elite importados e foco no seu objetivo individual de evolução física.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contato conteiner" id="contato" style="scroll-margin-top:150px">
+      <div class="contato-info">
+        <h2>CONTATE-NOS</h2>
+        <p>Estamos prontos para enfrentar os seus desafios e construir as melhores soluções juntos. Entre em contato com
+          a nossa equipe de suporte.</p>
+        <a href="mailto:suporte@patinhasshop.com.br">
+          <!-- Ícone de e-mail -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg> suporte@patinhasshop.com.br</a>
+        <a href="tel:+5511993322020">
+          <!-- Ícone de telefone -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+            </path>
+          </svg> (11) 9933-2202</a>
+        <div class="redes">
+          <a href="#" aria-label="Instagram"><img src="img/icone-instagram.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="TikTok"><img src="img/icone-tiktok.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="WhatsApp"><img src="img/icone-whatsapp.png" width="96" height="96" alt=""></a>
+        </div>
+      </div>
+      <form class="formulario">
+        <h3>DEIXE SUA MENSAGEM</h3>
+        <div class="campo"><label for="nome">SEU NOME COMPLETO</label><input id="nome" type="text"
+            placeholder="Entre com o seu nome"></div>
+        <div class="campo"><label for="email">E-MAIL DE CONTATO</label><input id="email" type="email"
+            placeholder="Entre com o seu e-mail"></div>
+        <div class="campo"><label for="mensagem">MENSAGEM</label><textarea id="mensagem"
+            placeholder="Escreva a sua mensagem ou dúvida..."></textarea></div>
+        <button type="submit" class="botao botao-dourado botao-total">ENVIAR MENSAGEM</button>
+      </form>
+    </section>
+
+    <section class="chamada conteiner">
+      <div class="chamada-img"><img src="img/treine-junto.jpg" width="700" height="470"
+          alt="Gato e cachorro na academia"></div>
+      <div class="chamada-texto">
+        <h2>TREINE JUNTO. <span>EVOLUA JUNTO.</span></h2>
+        <p>Na Patinhas Shop, você treina ao lado do seu pet, cuidando e fortalecendo vocês dois. Suplementos para você e
+          para seu amigo evoluírem.</p>
+      </div>
+      <div class="chamada-cards">
+        <div><span>
+            <!-- Ícone de energia -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"></path>
+            </svg></span><b>ENERGIA</b><small>Força mental e física</small></div>
+        <div><span>
+            <!-- Ícone de força -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5v11"></path>
+              <path d="M17.5 6.5v11"></path>
+              <path d="M3 9v6"></path>
+              <path d="M21 9v6"></path>
+              <path d="M6.5 12h11"></path>
+            </svg></span><b>FORÇA</b><small>Ganho de massa real</small></div>
+        <div><span>
+            <!-- Ícone de saúde -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <path d="M9 9h.01"></path>
+              <path d="M15 9h.01"></path>
+            </svg></span><b>BEM-ESTAR</b><small>Longevidade ativa</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteiner rodape-caixa">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-icone">
+            <!-- Ícone de logo -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <g transform="scale(.375)">
+                <ellipse cx="11" cy="30" rx="6" ry="8.5" transform="rotate(-25 11 30)"></ellipse>
+                <ellipse cx="24" cy="17" rx="6.5" ry="9.5" transform="rotate(-10 24 17)"></ellipse>
+                <ellipse cx="40" cy="17" rx="6.5" ry="9.5" transform="rotate(10 40 17)"></ellipse>
+                <ellipse cx="53" cy="30" rx="6" ry="8.5" transform="rotate(25 53 30)"></ellipse>
+                <path
+                  d="M32 29C22 29 14 40 14 48c0 7 6 10 12 8 3-1 4.5-1.5 6-1.5s3 .5 6 1.5c6 2 12-1 12-8 0-8-8-19-18-19z">
+                </path>
+              </g>
+            </svg></span><span class="logo-texto">PATINHAS
+            SHOP</span></a>
+        <p class="rodape-sobre">A primeira marca de suplementação de alta performance focada na evolução e saúde mútua
+          de pets e seus tutores. Ciência pura, energia brutal.</p>
+      </div>
+      <div>
+        <h4>LINKS ÚTEIS</h4>
+        <a href="index.html">Página Inicial</a><a href="produtos.html">Suplementos Pets</a><a
+          href="produtos.html">Suplementos Humanos</a><a href="#">Combos da Elite</a><a href="#">Laudos
+          Laboratoriais</a>
+      </div>
+      <div>
+        <h4>SUPORTE</h4>
+        <a href="#">Dúvidas Frequentes</a><a href="#">Política de Envio</a><a href="#">Trocas e Devoluções</a><a
+          href="#">Fale Conosco</a><a href="#">Trabalhe Conosco</a>
+      </div>
+      <div>
+        <h4>REDES SOCIAIS</h4>
+        <p>Acompanhe nossas novidades e compartilhe seus treinos e conquistas diárias!</p>
+        <div class="redes">
+          <a href="#" aria-label="Instagram"><img src="img/icone-instagram.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="TikTok"><img src="img/icone-tiktok.png" width="96" height="96" alt=""></a>
+          <a href="#" aria-label="WhatsApp"><img src="img/icone-whatsapp.png" width="96" height="96" alt=""></a>
+        </div>
+      </div>
+    </div>
+    <div class="conteiner rodape-base">
+      <span>© 2026 Patinhas Shop. Todos os direitos reservados.</span>
+      <span>Desenvolvido com ♥ para Máxima Performance e Qualidade.</span>
+    </div>
+  </footer>
+
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="favorites.js" defer></script>
+  <script src="contato.js" defer></script>
+</body>
+
+</html>

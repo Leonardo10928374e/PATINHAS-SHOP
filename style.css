@@ -1,0 +1,751 @@
+:root {
+  --bg: #050505;
+  --card: #111;
+  --card-2: #161616;
+  --line: #2a2a2a;
+  --gold: #d4a72c;
+  --gold-dark: #b88a14;
+  --text: #fff;
+  --muted: #9a9a9a;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased
+}
+
+a {
+  color: inherit;
+  text-decoration: none
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px
+}
+
+.conteiner {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 30px
+}
+
+.centro {
+  text-align: center
+}
+
+/* Regra geral das imagens: preenchem o bloco sem esticar */
+.destaque-img,
+.categoria-img,
+.produto-img,
+.chamada-img {
+  overflow: hidden
+}
+
+.destaque-img img,
+.categoria-img img,
+.produto-img img,
+.chamada-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .04em;
+  padding: 18px 42px;
+  border-radius: 8px;
+  text-align: center;
+  transition: .2s
+}
+
+.botao-dourado {
+  background: var(--gold);
+  color: #111
+}
+
+.botao-dourado:hover {
+  background: var(--gold-dark)
+}
+
+.botao-borda {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 15px 38px
+}
+
+.botao-borda:hover {
+  background: var(--gold);
+  color: #111
+}
+
+.botao-total {
+  display: block;
+  width: 100%;
+  padding: 15px
+}
+
+/* Topbar */
+.faixa-topo {
+  background: var(--gold);
+  color: #111;
+  font-size: 14px;
+  font-weight: 600
+}
+
+.faixa-topo .conteiner {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 9px;
+  padding-bottom: 9px
+}
+
+/* Header */
+.cabecalho {
+  border-bottom: 1px solid var(--line);
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10
+}
+
+.cabecalho-caixa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-top: 20px;
+  padding-bottom: 15px
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px
+}
+
+.logo-icone {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #111;
+  font-size: 22px
+}
+
+.logo-texto {
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: .02em
+}
+
+.logo-texto small {
+  display: block;
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: .2em;
+  margin-top: 4px
+}
+
+.busca {
+  flex: 1;
+  max-width: 538px;
+  display: flex;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden
+}
+
+.busca input {
+  flex: 1;
+  background: none;
+  border: 0;
+  color: #fff;
+  padding: 14px 20px;
+  font-family: inherit;
+  font-size: 16px
+}
+
+.busca input::placeholder {
+  color: var(--muted)
+}
+
+.busca input:focus {
+  outline: none
+}
+
+.busca button {
+  background: none;
+  border: 0;
+  color: var(--gold);
+  padding: 0 20px
+}
+
+.links-usuario {
+  display: flex;
+  gap: 30px;
+  font-size: 15px;
+  font-weight: 500
+}
+
+.links-usuario a:hover {
+  color: var(--gold)
+}
+
+.contador {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #111;
+  font-size: 12px;
+  font-weight: 700
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 12px 38px;
+  flex-wrap: wrap;
+  padding: 15px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .05em
+}
+
+.menu a {
+  padding-bottom: 15px;
+  border-bottom: 2px solid transparent;
+  transition: .2s
+}
+
+.menu a:hover,
+.menu a.ativo {
+  color: var(--gold);
+  border-color: var(--gold)
+}
+
+/* Hero: caixas 538px de altura, imagens enquadradas pelo topo (rosto sempre visível) */
+.destaque {
+  padding: 60px 0 50px;
+  background: radial-gradient(ellipse at center, #1a1405 0%, var(--bg) 70%)
+}
+
+.destaque-caixa {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  align-items: center;
+  gap: 30px
+}
+
+.destaque-img {
+  height: 538px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, #3a2a14, #0b0b0b)
+}
+
+.destaque-img img {
+  object-position: center top
+}
+
+.destaque-texto {
+  text-align: center
+}
+
+.destaque h1 {
+  font-size: 68px;
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: .04em
+}
+
+.destaque h1 em {
+  font-style: normal;
+  color: var(--gold);
+  font-weight: 600
+}
+
+.destaque-tags {
+  margin: 25px 0;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: .08em
+}
+
+.etiquetas {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 35px
+}
+
+.etiqueta {
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 15px;
+  text-align: left;
+  font-size: 11px;
+  line-height: 1.3
+}
+
+.etiqueta b {
+  display: block;
+  color: var(--gold);
+  font-size: 11px
+}
+
+.etiqueta span {
+  color: var(--muted)
+}
+
+/* Benefícios */
+.vantagens {
+  background: #0c0c0c;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line)
+}
+
+.vantagens-caixa {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-top: 22px;
+  padding-bottom: 22px
+}
+
+.vantagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px
+}
+
+.vantagem-icone {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(212, 167, 44, .12);
+  color: var(--gold);
+  font-size: 18px
+}
+
+.vantagem b {
+  display: block;
+  font-size: 14px;
+  letter-spacing: .04em
+}
+
+.vantagem small {
+  color: var(--muted);
+  font-size: 14px
+}
+
+/* Títulos de seção */
+.secao {
+  padding-top: 70px
+}
+
+.titulo {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: .04em;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--gold);
+  margin-bottom: 35px
+}
+
+.titulo-centro {
+  text-align: center;
+  border: 0;
+  padding: 0;
+  margin-bottom: 40px
+}
+
+/* Categorias: caixa 188px de altura */
+.categorias {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px
+}
+
+.categoria {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px;
+  transition: .2s
+}
+
+.categoria:hover {
+  border-color: var(--gold)
+}
+
+.categoria-img {
+  height: 188px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: linear-gradient(160deg, #2c2c2c, #0b0b0b)
+}
+
+.categoria-1 img {
+  object-fit: contain;
+  object-position: center bottom
+}
+
+/* PNG transparente: aparece inteiro */
+.categoria-4 img {
+  object-fit: contain
+}
+
+.categoria-2 img {
+  object-position: 60% center
+}
+
+.categoria-3 img {
+  object-position: center center
+}
+
+.categoria h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .03em
+}
+
+.categoria span {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold)
+}
+
+/* Produtos: caixa 300px de altura */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 45px
+}
+
+.produto {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px 15px 20px
+}
+
+.produto-img {
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: linear-gradient(160deg, #2a2a2a, #080808)
+}
+
+.produto-1 img {
+  object-position: center 40%
+}
+
+.produto-4 img {
+  object-position: 48% center
+}
+
+/* frasco do termogênico fica um pouco à esquerda do centro */
+.favorito {
+  position: absolute;
+  top: 328px;
+  left: 18px;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 19px
+}
+
+.produto-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--gold)
+}
+
+.produto-info span:last-child {
+  color: var(--muted);
+  font-weight: 500
+}
+
+.produto h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 5px 0 12px
+}
+
+.preco {
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.1
+}
+
+.produto small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 18px
+}
+
+/* Treine junto: caixa 200x80 */
+.chamada {
+  display: grid;
+  grid-template-columns: 250px 1fr auto;
+  align-items: center;
+  gap: 35px;
+  margin-top: 70px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 30px;
+  max-width: 1440px
+}
+
+.chamada-img {
+  height: 100px;
+  border-radius: 10px;
+  background: linear-gradient(160deg, #3a2a14, #0b0b0b)
+}
+
+.chamada-img img {
+  object-position: center 35%
+}
+
+.chamada h2 {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1
+}
+
+.chamada h2 span {
+  color: var(--gold)
+}
+
+.chamada p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+  max-width: 412px
+}
+
+.chamada-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 108px);
+  gap: 12px
+}
+
+.chamada-cards div {
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 8px;
+  text-align: center
+}
+
+.chamada-cards span {
+  color: var(--gold)
+}
+
+.chamada-cards b {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .05em
+}
+
+.chamada-cards small {
+  display: block;
+  font-size: 9px;
+  color: var(--muted);
+  line-height: 1.3
+}
+
+/* Rodapé */
+.rodape {
+  margin-top: 70px;
+  border-top: 1px solid var(--gold);
+  padding-top: 50px;
+  background: #000
+}
+
+.rodape-caixa {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.1fr;
+  gap: 50px
+}
+
+.rodape-sobre {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--muted);
+  max-width: 350px
+}
+
+.rodape h4 {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: .08em;
+  margin-bottom: 18px
+}
+
+.rodape-caixa a:not(.logo):not(.redes a) {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 11px
+}
+
+.rodape-caixa a:hover {
+  color: var(--gold)
+}
+
+.rodape-caixa p {
+  font-size: 14px;
+  color: var(--muted)
+}
+
+.redes {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px
+}
+
+.redes a {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #fff;
+  overflow: hidden
+}
+
+.redes a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+.rodape-base {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--muted)
+}
+
+@media (prefers-reduced-motion:reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important
+  }
+}
+
+/* Conta */
+.links-usuario .conta-sair {
+  color: var(--muted)
+}
+
+/* Aviso do carrinho */
+.aviso-carrinho {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--card-2);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: .25s
+}
+
+.aviso-carrinho.visivel {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto
+}
+
+.aviso-carrinho a {
+  color: var(--gold);
+  font-weight: 700;
+  white-space: nowrap
+}
+
+/* Favoritos */
+.contador-fav {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #111;
+  font-size: 12px;
+  font-weight: 700
+}
+
+.favorito {
+  transition: color .2s
+}
+
+.favorito:hover,
+.favorito.ativo {
+  color: #e6a139
+}
+
+/* Logo: substitui o emoji do logotipo em todas as páginas.
+   Basta colocar o arquivo img/logo-patinhas.png na pasta do site. */
+.logo-icone {
+  font-size: 0;
+  background: url("img/logopatinhas.png") center / cover no-repeat
+}

@@ -1,0 +1,111 @@
+/* Página de login — usa também o style.css */
+.conta {
+    display: grid;
+    place-items: start center;
+    padding: 70px 30px 20px
+}
+
+.conta-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 35px
+}
+
+.abas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--line)
+}
+
+.aba {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    padding: 0 0 12px;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 700
+}
+
+.aba:hover,
+.aba[aria-selected="true"] {
+    color: var(--gold)
+}
+
+.aba[aria-selected="true"] {
+    border-color: var(--gold)
+}
+
+.conta-card h1 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 6px
+}
+
+.conta-card .sub {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 24px
+}
+
+.conta-card .campo {
+    margin-bottom: 18px
+}
+
+.conta-card .campo label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px
+}
+
+.conta-card .campo input {
+    width: 100%;
+    background: #0a0a0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 15px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px
+}
+
+.conta-card .campo input:focus {
+    outline: none;
+    border-color: var(--gold)
+}
+
+.msg {
+    min-height: 20px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: #e74c3c
+}
+
+.conta-card button.botao {
+    border: 0
+}
+
+.conta-card button.botao:disabled {
+    opacity: .6;
+    cursor: wait
+}
+
+.conta-card .botao-borda {
+    border: 1px solid var(--gold);
+    margin-top: 12px
+}
+
+#painel-logado p {
+    margin-bottom: 24px;
+    color: var(--muted)
+}
+
+#painel-logado b {
+    color: var(--gold)
+}

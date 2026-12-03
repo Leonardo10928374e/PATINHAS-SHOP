@@ -1,0 +1,126 @@
+/* Página de produtos — usa também o style.css */
+.capa {
+    background: radial-gradient(ellipse at 25% 50%, #1a1405 0%, var(--bg) 70%);
+    border-bottom: 1px solid var(--line)
+}
+
+.capa-caixa {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 0;
+    padding-bottom: 0
+}
+
+.capa-img {
+    height: 320px;
+    overflow: hidden;
+    background: linear-gradient(90deg, #3a2a14, #0b0b0b)
+}
+
+.capa-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% center
+}
+
+.capa-texto h1 {
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: .06em;
+    line-height: 1.15
+}
+
+.capa-texto em {
+    font-style: normal;
+    color: var(--gold);
+    font-weight: 700
+}
+
+.capa-texto p {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    max-width: 375px
+}
+
+.bloco {
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border: 1px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 15px
+}
+
+.bloco-img {
+    height: 188px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    background: linear-gradient(160deg, #2c2c2c, #0b0b0b)
+}
+
+.bloco-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.bloco h3 {
+    color: var(--gold);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 10px
+}
+
+.bloco p {
+    font-size: 12px;
+    color: var(--muted);
+    flex: 1
+}
+
+.bloco small {
+    display: block;
+    margin-top: 18px;
+    font-size: 11px;
+    color: var(--gold)
+}
+
+.produto-img {
+    position: relative
+}
+
+.produto-img img {
+    object-position: center center
+}
+
+.selo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+    background: #c0392b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 5px
+}
+
+.produtos {
+    margin-bottom: 0
+}
+
+.chamada-img img {
+    object-position: center 30%
+}
+
+.bloco-img img {
+    object-position: 45% center
+}

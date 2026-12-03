@@ -1,0 +1,14 @@
+/* Página de favoritos — usa também o style.css */
+[hidden] {
+    display: none !important
+}
+
+.favoritos-vazio {
+    padding: 40px 0;
+    text-align: center
+}
+
+.favoritos-vazio p {
+    margin-bottom: 24px;
+    color: var(--muted)
+}

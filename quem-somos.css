@@ -1,0 +1,307 @@
+/* Página Quem somos — usa também o style.css */
+.cabecalho-pagina {
+    text-align: center;
+    padding-top: 70px;
+    padding-bottom: 50px
+}
+
+.cabecalho-pagina h1 {
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: .04em
+}
+
+.cabecalho-pagina span {
+    color: var(--gold)
+}
+
+.cabecalho-pagina p {
+    margin: 15px auto 0;
+    max-width: 600px;
+    font-size: 15px;
+    color: var(--muted)
+}
+
+.marca {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 20px;
+    padding-bottom: 80px
+}
+
+.marca-img {
+    height: 325px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: linear-gradient(160deg, #3a2a14, #0b0b0b)
+}
+
+.marca-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%
+}
+
+.marca-texto small {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 12px
+}
+
+.marca-texto h2 {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 18px
+}
+
+.marca-texto p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--gold);
+    opacity: .85
+}
+
+.pilares {
+    background: #0c0c0c;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line)
+}
+
+.pilares-caixa {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    padding-top: 70px;
+    padding-bottom: 70px
+}
+
+.pilar-icone {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 22px;
+    border-radius: 50%;
+    background: rgba(212, 167, 44, .12);
+    color: var(--gold);
+    font-size: 18px
+}
+
+.pilar h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 12px
+}
+
+.pilar p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted)
+}
+
+.contato {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+    padding-top: 80px;
+    padding-bottom: 80px
+}
+
+.contato-info h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 15px
+}
+
+.contato-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-bottom: 22px;
+    max-width: 425px
+}
+
+.contato-info>a {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 12px
+}
+
+.contato-info>a:hover {
+    color: var(--gold)
+}
+
+.contato-info .redes {
+    margin-top: 25px
+}
+
+.formulario {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 35px
+}
+
+.formulario h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 25px
+}
+
+.campo {
+    margin-bottom: 20px
+}
+
+.campo label {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    margin-bottom: 8px
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    background: #0a0a0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 15px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #666
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--gold)
+}
+
+.campo textarea {
+    height: 125px;
+    resize: vertical
+}
+
+button.botao {
+    border: 0
+}
+
+/* Mensagem de agradecimento do formulário */
+.aviso-form {
+    min-height: 20px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: #e74c3c
+}
+
+.sucesso {
+    display: none;
+    text-align: center;
+    padding: 30px 10px
+}
+
+.formulario.enviado>:not(.sucesso) {
+    display: none
+}
+
+.formulario.enviado>.sucesso {
+    display: block;
+    animation: sucesso-entra .5s cubic-bezier(.2, .8, .2, 1) both
+}
+
+.sucesso svg {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 22px
+}
+
+.sucesso .anel,
+.sucesso .visto {
+    fill: none;
+    stroke: var(--gold);
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.sucesso .anel {
+    stroke-width: 2.5;
+    stroke-dasharray: 166;
+    stroke-dashoffset: 166;
+    animation: traco .7s .15s ease-out forwards
+}
+
+.sucesso .visto {
+    stroke-width: 3.5;
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    animation: traco .4s .75s ease-out forwards
+}
+
+.sucesso h3 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    outline: none
+}
+
+.sucesso p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-bottom: 26px
+}
+
+@keyframes traco {
+    to {
+        stroke-dashoffset: 0
+    }
+}
+
+@keyframes sucesso-entra {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.97)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+
+    .formulario.enviado>.sucesso,
+    .sucesso .anel,
+    .sucesso .visto {
+        animation: none !important
+    }
+
+    .sucesso .anel,
+    .sucesso .visto {
+        stroke-dashoffset: 0
+    }
+}
+
+.sucesso button.botao-borda {
+    background: none;
+    border: 1px solid var(--gold)
+}
+
+.sucesso button.botao-borda:hover {
+    background: var(--gold)
+}
